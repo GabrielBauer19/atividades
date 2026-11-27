@@ -1,0 +1,142 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "CRUD Convidados - Aula 09",
+  "collectionId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+  "dateExported": "2026-11-24T23:00:00.000Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "41098e09-f724-469e-ae41-960dfea098e9",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "1. GET /convidados/1 (200)",
+      "url": "http://localhost:3000/convidados/1",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "15122bb2-f9d8-4e38-a95c-7487587a7199",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "2. PUT /convidados/1 (200)",
+      "url": "http://localhost:3000/convidados/1",
+      "method": "PUT",
+      "sortNum": 20000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Ana\",\n  \"idade\": 29,\n  \"email\": \"ana@email.com\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "45ac9a62-9b0c-4101-b5ed-58ce3895dd0a",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "3. PATCH /convidados/1 (200)",
+      "url": "http://localhost:3000/convidados/1",
+      "method": "PATCH",
+      "sortNum": 30000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"idade\": 29\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "b1855518-91a1-40ed-bfc3-100d5ce1650c",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "4. DELETE /convidados/2 (204)",
+      "url": "http://localhost:3000/convidados/2",
+      "method": "DELETE",
+      "sortNum": 40000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "13ad4253-87fa-4535-98ac-af65e44b89d8",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "5. GET /convidados/2 (404)",
+      "url": "http://localhost:3000/convidados/2",
+      "method": "GET",
+      "sortNum": 50000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "37a48d2c-5f27-4bd1-893a-449154e5c398",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "Extra: GET /convidados (200)",
+      "url": "http://localhost:3000/convidados",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "d66e4694-ed6c-42c2-ba1a-8a0c26098066",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "Extra: POST /convidados (201)",
+      "url": "http://localhost:3000/convidados",
+      "method": "POST",
+      "sortNum": 70000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Carla\",\n  \"idade\": 22,\n  \"email\": \"carla@email.com\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "8e3f2a10-6c4b-4d7e-9a21-5b0c7d9e1f01",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "Desafio: PATCH /convidados/2/restaurar (200)",
+      "url": "http://localhost:3000/convidados/2/restaurar",
+      "method": "PATCH",
+      "sortNum": 80000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "8e3f2a10-6c4b-4d7e-9a21-5b0c7d9e1f02",
+      "colId": "72f6c1e8-219a-43d2-bccf-1913318303b0",
+      "containerId": "",
+      "name": "Desafio: GET /convidados/2 depois de restaurar (200)",
+      "url": "http://localhost:3000/convidados/2",
+      "method": "GET",
+      "sortNum": 90000,
+      "created": "2026-11-24T23:00:00.000Z",
+      "modified": "2026-11-24T23:00:00.000Z",
+      "headers": [],
+      "tests": []
+    }
+  ]
+}

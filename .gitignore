@@ -1,2 +1,5 @@
 node_modules
 dist
+# fotos enviadas não vão para o git (só a pasta vazia)
+**/uploads/*
+!**/uploads/.gitkeep
