@@ -1,0 +1,10 @@
+{
+  "name": "serverless-aula14",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "node rodar-local.js",
+    "dev": "npx vercel dev"
+  }
+}
